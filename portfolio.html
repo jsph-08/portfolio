@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph DeLeon | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="lightning">
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+    </div>
+
+    <script>
+        for (let i = 0; i < 50; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 5 + 's';
+            particle.style.width = Math.random() * 3 + 1 + 'px';
+            particle.style.height = particle.style.width;
+            particle.style.background = `rgba(0, ${150 + Math.random() * 100}, 255, ${0.2 + Math.random() * 0.3})`;
+            document.body.appendChild(particle);
+        }
+    </script>
+
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <h2>JD<span class="dot">.</span></h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+
+        <header class="page-header">
+            <h1>My Portfolio</h1>
+            <div class="divider"></div>
+            <p class="subhead">Skills, projects, and learning journey</p>
+        </header>
+
+        <!-- Skills with Progress Bars -->
+        <section class="skills-section">
+            <h2>Technical Skills</h2>
+            <div class="skill-container">
+                <div class="skill-item">
+                    <span class="skill-label">HTML5</span>
+                    <div class="progress-bg">
+                        <div class="progress-fill" style="width: 50%">50%</div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-label">CSS3</span>
+                    <div class="progress-bg">
+                        <div class="progress-fill" style="width: 50%">50%</div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-label">Hardware</span>
+                    <div class="progress-bg">
+                        <div class="progress-fill" style="width: 60%">60%</div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-label">Networking</span>
+                    <div class="progress-bg">
+                        <div class="progress-fill" style="width: 55%">55%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="projects-section">
+            <h2>Sample Projects</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <i class="fas fa-microchip"></i>
+                    <h3>PC Components Guide</h3>
+                    <p>Created an infographic poster explaining computer parts and their functions for our hardware class.</p>
+                </article>
+                <article class="project-card">
+                    <i class="fas fa-blog"></i>
+                    <h3>Personal Blog Page</h3>
+                    <p>Built a simple blog layout using HTML and CSS to document my first-year IT experiences.</p>
+                </article>
+                <article class="project-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS Layout Practice</h3>
+                    <p>Experimented with Flexbox and Grid to create responsive card layouts and navigation bars.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Learning Reflections -->
+        <section class="reflections">
+            <h2>Learning Reflections</h2>
+            <div class="reflection-item">
+                <h3>First Year Insights</h3>
+                <p>"I learned that patience is key in programming. Debugging taught me to think step by step."</p>
+            </div>
+            <div class="reflection-item">
+                <h3>Current Challenges</h3>
+                <p>"Working on responsive design - making websites look good on all devices."</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Joseph DeLeon | 2nd Year BSIT - OLSHCO</p>
+        </footer>
+    </div>
+</body>
+</html>

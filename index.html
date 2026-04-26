@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph DeLeon | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Lightning Effects -->
+    <div class="lightning">
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+    </div>
+
+    <!-- Floating Particles -->
+    <script>
+        for (let i = 0; i < 50; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 5 + 's';
+            particle.style.width = Math.random() * 3 + 1 + 'px';
+            particle.style.height = particle.style.width;
+            particle.style.background = `rgba(0, ${150 + Math.random() * 100}, 255, ${0.2 + Math.random() * 0.3})`;
+            document.body.appendChild(particle);
+        }
+    </script>
+
+    <div class="container">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="logo">
+                <h2>JD<span class="dot">.</span></h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section with Profile Image -->
+<section class="hero">
+    <div class="hero-content">
+        <!-- PROFILE IMAGE - nakabilog -->
+        <div class="profile-wrapper">
+            <img src="profile.jpg" alt="Joseph DeLeon" class="profile-img" onerror="this.onerror=null; this.src='https://via.placeholder.com/150/0a2a4a/00a8ff?text=JD';">
+        </div>
+        <h1>Joseph DeLeon</h1>
+        <p class="tagline">2nd Year BS Information Technology Student</p>
+        <p class="intro">I'm passionate about digital learning and technology, and I'm always developing my abilities to produce solutions that help my community.</p>
+        <a href="about.html" class="btn">Learn More About Me!</a>
+    </div>
+</section>
+
+        <!-- Skills Preview -->
+        <section class="skills-preview">
+            <h2>Technical Skills</h2>
+            <div class="skill-tags">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">Hardware Basics</span>
+                <span class="skill-tag">Networking</span>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Joseph DeLeon | 2nd Year BSIT - OLSHCO</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph DeLeon | Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="lightning">
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+    </div>
+
+    <script>
+        for (let i = 0; i < 50; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 5 + 's';
+            particle.style.width = Math.random() * 3 + 1 + 'px';
+            particle.style.height = particle.style.width;
+            particle.style.background = `rgba(0, ${150 + Math.random() * 100}, 255, ${0.2 + Math.random() * 0.3})`;
+            document.body.appendChild(particle);
+        }
+    </script>
+
+    <div class="auth-card">
+        <h1><i class="fas fa-bolt"></i> Register</h1>
+        <p class="auth-sub">Create your account to join</p>
+        <form id="registerForm">
+            <div class="auth-group">
+                <label><i class="fas fa-user"></i> Full Name</label>
+                <input type="text" id="regName" placeholder="Enter your full name" required>
+            </div>
+            <div class="auth-group">
+                <label><i class="fas fa-envelope"></i> Email</label>
+                <input type="email" id="regEmail" placeholder="Enter your email" required>
+            </div>
+            <div class="auth-group">
+                <label><i class="fas fa-lock"></i> Password</label>
+                <input type="password" id="regPass" placeholder="Enter your password" required>
+            </div>
+            <div class="auth-group">
+                <label><i class="fas fa-shield-alt"></i> Confirm Password</label>
+                <input type="password" id="regConfirm" placeholder="Confirm your password" required>
+            </div>
+            <button type="submit" class="auth-btn">Create Account</button>
+        </form>
+        <p class="auth-footer">Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+
+    <footer class="auth-copyright">
+        <p>Joseph DeLeon | 2nd Year BSIT - OLSHCO</p>
+    </footer>
+
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const password = document.getElementById('regPass').value;
+            const confirm = document.getElementById('regConfirm').value;
+            
+            if (password !== confirm) {
+                alert("Passwords do not match!");
+                return;
+            }
+            
+            alert("Registration Successful!");
+            window.location.href = "login.html";
+        });
+    </script>
+</body>
+</html>

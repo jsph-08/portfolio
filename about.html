@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph DeLeon | About</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="lightning">
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+        <div class="lightning-bolt"></div>
+    </div>
+
+    <script>
+        for (let i = 0; i < 50; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 5 + 's';
+            particle.style.width = Math.random() * 3 + 1 + 'px';
+            particle.style.height = particle.style.width;
+            particle.style.background = `rgba(0, ${150 + Math.random() * 100}, 255, ${0.2 + Math.random() * 0.3})`;
+            document.body.appendChild(particle);
+        }
+    </script>
+
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <h2>JD<span class="dot">.</span></h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+
+        <header class="page-header">
+            <h1>About Me</h1>
+            <div class="divider"></div>
+        </header>
+
+        <!-- About Grid Cards -->
+        <section class="about-grid">
+            <div class="profile-card">
+                <div class="profile-icon">
+                    <i class="fas fa-user-astronaut"></i>
+                </div>
+                <h3>Personal Background</h3>
+                <p>I'm 19 years old from Guimba. My fascination with technology began when I started exploring computers and learning how they work. This curiosity motivated me to understand the systems and processes behind modern technology.</p>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>Academic Journey</h3>
+                <p>Currently in my second year of BSIT at Our Lady of the Sacred Heart College. I maintain good standing while actively learning web development and hardware fundamentals.</p>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3>Future Goals</h3>
+                <p>My goal is to become a web developer and contribute to digital literacy programs in my province, while developing tools that can help small businesses grow through digital technology.</p>
+            </div>
+        </section>
+
+        <!-- Why IT Section -->
+        <section class="details-section">
+            <h2>Why I Chose IT</h2>
+            <ul class="reason-list">
+                <li>⚡ Passionate about building and creating digital solutions</li>
+                <li>⚡ Recognize the increasing opportunities in the tech industry</li>
+                <li>⚡ Aspired to empower my community through technology</li>
+                <li>⚡ Excited to constantly learn and explore new tech skills</li>
+            </ul>
+        </section>
+
+        <!-- Life Outside -->
+        <section class="details-section">
+            <h2>Life Outside Academics</h2>
+            <p>When I'm not coding, I play basketball with friends, watch tech tutorials on YouTube, and assist neighbors with computer issues. I also enjoy mobile photography during weekends.</p>
+        </section>
+
+        <footer>
+            <p>Joseph DeLeon | 2nd Year BSIT - OLSHCO</p>
+        </footer>
+    </div>
+</body>
+</html>
